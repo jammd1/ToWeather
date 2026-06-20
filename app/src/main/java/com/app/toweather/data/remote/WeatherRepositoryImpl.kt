@@ -1,7 +1,7 @@
 package com.app.toweather.data.remote
 
 import android.util.Log
-import com.app.toweather.WeatherRepository
+import com.app.toweather.domain.WeatherRepository
 
 // Weather 레포 구현체
 class WeatherRepositoryImpl: WeatherRepository {

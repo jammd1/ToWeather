@@ -1,4 +1,4 @@
-package com.app.toweather
+package com.app.toweather.domain
 
 import com.app.toweather.data.remote.WeatherResponse
 
